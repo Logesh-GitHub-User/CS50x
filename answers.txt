@@ -1,0 +1,11 @@
+sort1 uses: Bubble Sort
+
+How do you know?: When We input reversed 10k into this sort, It takes the longest time to sort the list of numbers. We know that, in bubble sort the largest number bubbles up to the last. So Ideally it will take the longest time to sort a reversed list of numbers.
+
+sort2 uses: Merge Sort
+
+How do you know?: Merge Sort is faster than Selection sort and Bubble sort. As sort2 took lesser time to sort the given numbers(random 10k) than sort1 and sort3, Sort2 is Merge sort.
+
+sort3 uses: Selection Sort
+
+How do you know?: It takes the longer time to sort the sorted 10000 numbers. We know that selection sort picks up the smallest element by going through the rest of the array and it does not have a case where the list of numbers is already sorted. So, Considering these factors sort3 is Selection sort.
